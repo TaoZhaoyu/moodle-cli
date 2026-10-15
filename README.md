@@ -2,7 +2,7 @@
 
 基于 [zs-andy/lms-cli](https://github.com/zs-andy/lms-cli) 的 **通用 Moodle 命令行与 MCP 学习助手**。连接你指定的 Moodle 站点，支持多学校、多账号、独立时区，以及根域名或子目录部署（例如 `https://learn.example.edu/moodle`）。
 
-保留 CLI/MCP、隔离 worker、凭据加密、本地待办及 ICS 导出；仅支持 Moodle。HSUHK 是可选网址预设，不是默认学校或功能限制。
+保留 CLI/MCP、隔离 worker、凭据加密、本地待办及 ICS 导出；仅支持 Moodle。
 
 当前已验证构建与离线测试，**尚未用真实账号验证学校 SSO/MFA 或课程读取**。各站点必须启用相应 Web Services/移动端服务，并允许你的账号访问。通用接入能力不代表所有 Moodle 版本、登录方式或第三方插件均兼容。此分支为本地开发版，不是学校官方或已签名、公证的安装包。
 
