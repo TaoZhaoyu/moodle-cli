@@ -47,7 +47,7 @@
     "auth:install": "node node_modules/electron/install.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.27.1",
+    "@modelcontextprotocol/sdk": "1.32.1",
     "@napi-rs/keyring": "2.1.0",
     "ajv": "8.20.0",
     "commander": "14.0.3",

@@ -22,6 +22,8 @@ export function codexExecutable(): Executable {
     return { command: value, prefix: [] };
   }
   const appCandidates = process.platform === 'darwin' ? [
+    '/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex',
+    join(homedir(), 'Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex'),
     '/Applications/Codex.app/Contents/Resources/codex', '/Applications/ChatGPT.app/Contents/Resources/codex',
     join(homedir(), 'Applications/Codex.app/Contents/Resources/codex'), join(homedir(), 'Applications/ChatGPT.app/Contents/Resources/codex'),
   ] : [];
